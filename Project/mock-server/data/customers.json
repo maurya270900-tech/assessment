@@ -1,0 +1,222 @@
+[
+  {
+    "customer_id": "CUST-001",
+    "first_name": "Rahul",
+    "last_name": "Mehta",
+    "email": "rahul.mehta@gmail.com",
+    "phone": "+91-98201-34567",
+    "address": "42, Shanti Nagar, Sector 14, Gurugram, Haryana 122001",
+    "date_of_birth": "1988-03-15",
+    "account_balance": 45230.75,
+    "created_at": "2021-06-12T09:23:11Z"
+  },
+  {
+    "customer_id": "CUST-002",
+    "first_name": "Priya",
+    "last_name": "Sharma",
+    "email": "priya.sharma94@yahoo.com",
+    "phone": "+91-99110-87654",
+    "address": "B-12, DLF Phase 2, Gurugram, Haryana 122002",
+    "date_of_birth": "1994-07-22",
+    "account_balance": 12800.00,
+    "created_at": "2022-01-05T14:10:00Z"
+  },
+  {
+    "customer_id": "CUST-003",
+    "first_name": "Arjun",
+    "last_name": "Kapoor",
+    "email": "arjun.kapoor@outlook.com",
+    "phone": "+91-70041-23456",
+    "address": "301, Palm Grove Apartments, Andheri West, Mumbai, Maharashtra 400053",
+    "date_of_birth": "1985-11-08",
+    "account_balance": 98750.50,
+    "created_at": "2020-09-18T08:45:30Z"
+  },
+  {
+    "customer_id": "CUST-004",
+    "first_name": "Sneha",
+    "last_name": "Iyer",
+    "email": "sneha.iyer@hotmail.com",
+    "phone": "+91-80012-56789",
+    "address": "15, Koramangala 5th Block, Bengaluru, Karnataka 560095",
+    "date_of_birth": "1992-04-30",
+    "account_balance": 33100.25,
+    "created_at": "2021-11-22T11:30:45Z"
+  },
+  {
+    "customer_id": "CUST-005",
+    "first_name": "Vikram",
+    "last_name": "Singh",
+    "email": "vikramsingh1987@gmail.com",
+    "phone": "+91-95555-11223",
+    "address": "78, Rajpur Road, Dehradun, Uttarakhand 248001",
+    "date_of_birth": "1987-09-14",
+    "account_balance": 7650.00,
+    "created_at": "2023-03-01T07:00:00Z"
+  },
+  {
+    "customer_id": "CUST-006",
+    "first_name": "Anjali",
+    "last_name": "Verma",
+    "email": "anjali.verma@rediffmail.com",
+    "phone": "+91-88001-44332",
+    "address": "22, Civil Lines, Prayagraj, Uttar Pradesh 211001",
+    "date_of_birth": "1990-12-01",
+    "account_balance": 55400.80,
+    "created_at": "2020-04-14T16:20:00Z"
+  },
+  {
+    "customer_id": "CUST-007",
+    "first_name": "Rohan",
+    "last_name": "Desai",
+    "email": "rohan.desai@gmail.com",
+    "phone": "+91-73456-98765",
+    "address": "9, Navrangpura, Ahmedabad, Gujarat 380009",
+    "date_of_birth": "1983-06-25",
+    "account_balance": 120000.00,
+    "created_at": "2019-08-30T10:15:22Z"
+  },
+  {
+    "customer_id": "CUST-008",
+    "first_name": "Meera",
+    "last_name": "Nair",
+    "email": "meera.nair88@gmail.com",
+    "phone": "+91-94470-33221",
+    "address": "Flat 4B, Sreekrishna Apartments, Thrissur, Kerala 680001",
+    "date_of_birth": "1988-02-19",
+    "account_balance": 29300.60,
+    "created_at": "2022-07-11T13:55:00Z"
+  },
+  {
+    "customer_id": "CUST-009",
+    "first_name": "Karthik",
+    "last_name": "Rajan",
+    "email": "karthik.rajan@wipro.com",
+    "phone": "+91-98430-12345",
+    "address": "64, Anna Nagar East, Chennai, Tamil Nadu 600102",
+    "date_of_birth": "1991-08-05",
+    "account_balance": 61500.90,
+    "created_at": "2021-02-28T09:00:00Z"
+  },
+  {
+    "customer_id": "CUST-010",
+    "first_name": "Pooja",
+    "last_name": "Agarwal",
+    "email": "pooja.agarwal@gmail.com",
+    "phone": "+91-76543-21098",
+    "address": "33, Lajpat Nagar Part 2, New Delhi 110024",
+    "date_of_birth": "1996-05-17",
+    "account_balance": 8900.00,
+    "created_at": "2023-06-15T18:30:00Z"
+  },
+  {
+    "customer_id": "CUST-011",
+    "first_name": "Siddharth",
+    "last_name": "Joshi",
+    "email": "sidjoshi82@gmail.com",
+    "phone": "+91-90280-67890",
+    "address": "Plot 7, Baner Road, Pune, Maharashtra 411045",
+    "date_of_birth": "1982-10-28",
+    "account_balance": 74200.15,
+    "created_at": "2020-12-01T12:00:00Z"
+  },
+  {
+    "customer_id": "CUST-012",
+    "first_name": "Divya",
+    "last_name": "Krishnamurthy",
+    "email": "divya.krish@infosys.com",
+    "phone": "+91-81234-56789",
+    "address": "18, Indiranagar 100 Feet Road, Bengaluru, Karnataka 560038",
+    "date_of_birth": "1993-01-11",
+    "account_balance": 43750.00,
+    "created_at": "2021-09-09T10:10:10Z"
+  },
+  {
+    "customer_id": "CUST-013",
+    "first_name": "Amit",
+    "last_name": "Bhatia",
+    "email": "amit.bhatia@tcs.com",
+    "phone": "+91-98765-43210",
+    "address": "5, Model Town Phase 3, Ludhiana, Punjab 141002",
+    "date_of_birth": "1979-07-04",
+    "account_balance": 215000.00,
+    "created_at": "2018-05-20T08:30:00Z"
+  },
+  {
+    "customer_id": "CUST-014",
+    "first_name": "Neha",
+    "last_name": "Pandey",
+    "email": "neha.pandey95@gmail.com",
+    "phone": "+91-77009-88776",
+    "address": "102, Hazratganj, Lucknow, Uttar Pradesh 226001",
+    "date_of_birth": "1995-03-23",
+    "account_balance": 17600.40,
+    "created_at": "2022-10-10T15:45:00Z"
+  },
+  {
+    "customer_id": "CUST-015",
+    "first_name": "Gaurav",
+    "last_name": "Malhotra",
+    "email": "gaurav.malhotra@gmail.com",
+    "phone": "+91-85001-77654",
+    "address": "88, Sector 22, Chandigarh 160022",
+    "date_of_birth": "1986-12-30",
+    "account_balance": 52100.00,
+    "created_at": "2020-07-07T07:07:07Z"
+  },
+  {
+    "customer_id": "CUST-016",
+    "first_name": "Ishaan",
+    "last_name": "Chaudhary",
+    "email": "ishaan.c@outlook.com",
+    "phone": "+91-92345-67891",
+    "address": "Plot 55, Vaishali Nagar, Jaipur, Rajasthan 302021",
+    "date_of_birth": "1998-09-09",
+    "account_balance": 5400.00,
+    "created_at": "2023-11-01T11:11:11Z"
+  },
+  {
+    "customer_id": "CUST-017",
+    "first_name": "Sunita",
+    "last_name": "Rao",
+    "email": "sunita.rao@gmail.com",
+    "phone": "+91-96321-54870",
+    "address": "23, Jubilee Hills Road 36, Hyderabad, Telangana 500033",
+    "date_of_birth": "1980-04-16",
+    "account_balance": 89400.70,
+    "created_at": "2019-03-25T14:00:00Z"
+  },
+  {
+    "customer_id": "CUST-018",
+    "first_name": "Manish",
+    "last_name": "Tiwari",
+    "email": "manish.tiwari@rediffmail.com",
+    "phone": "+91-84520-11234",
+    "address": "11, Shyam Nagar, Kanpur, Uttar Pradesh 208013",
+    "date_of_birth": "1984-06-18",
+    "account_balance": 31800.55,
+    "created_at": "2021-04-04T09:09:09Z"
+  },
+  {
+    "customer_id": "CUST-019",
+    "first_name": "Kavitha",
+    "last_name": "Subramaniam",
+    "email": "kavitha.sub@yahoo.com",
+    "phone": "+91-78901-23456",
+    "address": "7, T. Nagar, Chennai, Tamil Nadu 600017",
+    "date_of_birth": "1989-11-27",
+    "account_balance": 67000.00,
+    "created_at": "2020-01-15T06:30:00Z"
+  },
+  {
+    "customer_id": "CUST-020",
+    "first_name": "Deepak",
+    "last_name": "Saxena",
+    "email": "deepak.saxena@gmail.com",
+    "phone": "+91-99001-55443",
+    "address": "46, MG Road, Indore, Madhya Pradesh 452001",
+    "date_of_birth": "1977-02-14",
+    "account_balance": 182500.30,
+    "created_at": "2017-12-25T00:00:00Z"
+  }
+]

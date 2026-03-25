@@ -1,0 +1,51 @@
+version: "3.8"
+
+services:
+
+  postgres:
+    image: postgres:15
+    container_name: postgres_db
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      ?POSTGRES_DB: customer_db
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  mock-server:
+    build: ./mock-server
+    container_name: flask_mock_server
+    ports:
+      - "5000:5000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:5000/api/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  pipeline-service:
+    build: ./pipeline-service
+    container_name: fastapi_pipeline
+    ports:
+      - "8000:8000"
+    depends_on:
+      - postgres
+      - mock-server
+    environment:
+      DATABASE_URL: postgresql://postgres:password@postgres:5432/customer_db
+
+volumes:
+  postgres_data:
+
+  #  condition: service_healthy
+  #  condition: service_healthy
